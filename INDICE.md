@@ -11,6 +11,7 @@
 - [Art. 7.](art-007.md)
 - [Art. 8.](art-008.md)
 - [Art. 9.](art-009.md)
+- [Art. 9-bis.](art-009-bis.md)
 - [Art. 10.](art-010.md)
 - [Art. 11.](art-011.md)
 - [Art. 12.](art-012.md)
