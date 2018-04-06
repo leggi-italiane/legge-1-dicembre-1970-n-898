@@ -18,4 +18,3 @@
 - [Art. 12-ter.](art-012-ter.md)
 - [Art. 12-quater.](art-012-quater.md)
 - [Art. 12-quinquies.](art-012-quinquies.md)
-- [Art. 12-sexies.](art-012-sexies.md)
